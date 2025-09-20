@@ -261,9 +261,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Author
 
-**Aditya Kasuhik**
-- GitHub: [@adityakasuhik](https://github.com/adityakasuhik)
-- Email: aditya.kasuhik@example.com
+**Aryan Kumar**
+- GitHub: [@Aryan Kumar](https://github.com/aryankumar)
+- Email: aryan.kumar@example.com
 
 ## 🙏 Acknowledgments
 
@@ -279,5 +279,6 @@ For support, email support@medimindai.com or join our [Telegram Bot](TELEGRAM_BO
 
 ---
 
-**Built with ❤️ for better healthcare accessibility**#   M e d A I  
+**Built with ❤️ for better healthcare accessibility**#   M e d A I 
+ 
  
