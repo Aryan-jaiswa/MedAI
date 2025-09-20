@@ -1,0 +1,290 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(220, 13%, 9%);
+  --foreground: hsl(210, 20%, 92%);
+  --card: hsl(220, 13%, 14%);
+  --card-foreground: hsl(210, 20%, 92%);
+  --popover: hsl(220, 13%, 14%);
+  --popover-foreground: hsl(210, 20%, 92%);
+  --primary: hsl(217, 91%, 60%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(220, 13%, 16%);
+  --secondary-foreground: hsl(210, 20%, 85%);
+  --muted: hsl(220, 13%, 16%);
+  --muted-foreground: hsl(215, 14%, 58%);
+  --accent: hsl(220, 13%, 18%);
+  --accent-foreground: hsl(217, 91%, 60%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(220, 13%, 22%);
+  --input: hsl(220, 13%, 22%);
+  --ring: hsl(217, 91%, 60%);
+  --success: hsl(142, 76%, 36%);
+  --warning: hsl(38, 92%, 50%);
+  --chart-1: hsl(217, 91%, 60%);
+  --chart-2: hsl(142, 76%, 36%);
+  --chart-3: hsl(38, 92%, 50%);
+  --chart-4: hsl(0, 84%, 60%);
+  --chart-5: hsl(283, 39%, 53%);
+  --sidebar: hsl(220, 13%, 18%);
+  --sidebar-foreground: hsl(210, 20%, 85%);
+  --sidebar-primary: hsl(217, 91%, 60%);
+  --sidebar-primary-foreground: hsl(0, 0%, 100%);
+  --sidebar-accent: hsl(220, 13%, 22%);
+  --sidebar-accent-foreground: hsl(217, 91%, 60%);
+  --sidebar-border: hsl(220, 13%, 28%);
+  --sidebar-ring: hsl(217, 91%, 60%);
+  --font-sans: 'Inter', 'Open Sans', sans-serif;
+  --font-serif: 'Georgia', serif;
+  --font-mono: 'Menlo', monospace;
+  --radius: 0.75rem;
+  --shadow-2xs: 0px 1px 2px 0px hsl(221, 83%, 53%, 0.05);
+  --shadow-xs: 0px 1px 3px 0px hsl(221, 83%, 53%, 0.1);
+  --shadow-sm: 0px 1px 3px 0px hsl(221, 83%, 53%, 0.1), 0px 1px 2px -1px hsl(221, 83%, 53%, 0.1);
+  --shadow: 0px 1px 3px 0px hsl(221, 83%, 53%, 0.1), 0px 1px 2px -1px hsl(221, 83%, 53%, 0.1);
+  --shadow-md: 0px 4px 6px -1px hsl(221, 83%, 53%, 0.1), 0px 2px 4px -2px hsl(221, 83%, 53%, 0.1);
+  --shadow-lg: 0px 10px 15px -3px hsl(221, 83%, 53%, 0.1), 0px 4px 6px -4px hsl(221, 83%, 53%, 0.1);
+  --shadow-xl: 0px 20px 25px -5px hsl(221, 83%, 53%, 0.1), 0px 8px 10px -6px hsl(221, 83%, 53%, 0.1);
+  --shadow-2xl: 0px 25px 50px -12px hsl(221, 83%, 53%, 0.25);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+}
+
+.dark {
+  --background: hsl(220, 13%, 6%);
+  --foreground: hsl(210, 20%, 90%);
+  --card: hsl(220, 13%, 10%);
+  --card-foreground: hsl(210, 20%, 90%);
+  --popover: hsl(220, 13%, 10%);
+  --popover-foreground: hsl(210, 20%, 90%);
+  --primary: hsl(217, 91%, 60%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(220, 13%, 12%);
+  --secondary-foreground: hsl(210, 20%, 82%);
+  --muted: hsl(220, 13%, 12%);
+  --muted-foreground: hsl(215, 14%, 55%);
+  --accent: hsl(220, 13%, 14%);
+  --accent-foreground: hsl(217, 91%, 60%);
+  --destructive: hsl(0, 63%, 31%);
+  --destructive-foreground: hsl(210, 40%, 98%);
+  --border: hsl(220, 13%, 18%);
+  --input: hsl(220, 13%, 18%);
+  --ring: hsl(217, 91%, 60%);
+  --sidebar: hsl(220, 13%, 8%);
+  --sidebar-foreground: hsl(210, 20%, 82%);
+  --sidebar-primary: hsl(217, 91%, 60%);
+  --sidebar-primary-foreground: hsl(0, 0%, 100%);
+  --sidebar-accent: hsl(220, 13%, 14%);
+  --sidebar-accent-foreground: hsl(217, 91%, 60%);
+  --sidebar-border: hsl(220, 13%, 24%);
+  --sidebar-ring: hsl(217, 91%, 60%);
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: var(--background);
+    color: var(--foreground);
+    min-height: 100vh;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  /* Smooth transitions for all interactive elements */
+  button, a, input, textarea, select {
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* Enhanced scrollbar styling */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--muted-foreground) / 0.3);
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--muted-foreground) / 0.5);
+  }
+}
+
+.voice-recording {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.floating-emergency {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 1000;
+}
+
+/* Enhanced modern animations */
+.fade-in {
+  animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.slide-in-left {
+  animation: slideInLeft 0.3s ease-out;
+}
+
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-20px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.card-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px -5px hsl(var(--primary) / 0.1), 0 8px 10px -6px hsl(var(--primary) / 0.1);
+}
+
+.button-smooth {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.button-smooth::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.5s;
+}
+
+.button-smooth:hover::before {
+  left: 100%;
+}
+
+.nav-item {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+.nav-item:hover {
+  transform: translateX(4px);
+}
+
+.nav-item.active::before {
+  content: '';
+  position: absolute;
+  left: -12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 3px;
+  height: 20px;
+  background: var(--primary);
+  border-radius: 2px;
+}
+
+/* Voice visualization */
+.voice-wave {
+  animation: voice-wave 1.5s ease-in-out infinite;
+}
+
+@keyframes voice-wave {
+  0%, 100% { transform: scaleY(1); }
+  50% { transform: scaleY(1.5); }
+}
+
+/* Chat message animations */
+.chat-message-enter {
+  animation: chat-slide-in 0.3s ease-out;
+}
+
+@keyframes chat-slide-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* File upload hover effects */
+.upload-zone:hover {
+  border-color: var(--primary);
+  background-color: hsl(var(--primary) / 0.02);
+}
+
+/* Health status indicators with modern design */
+.health-status-good {
+  color: var(--success);
+  background: linear-gradient(135deg, hsl(var(--success) / 0.1), hsl(var(--success) / 0.05));
+  border: 1px solid hsl(var(--success) / 0.2);
+}
+
+.health-status-warning {
+  color: var(--warning);
+  background: linear-gradient(135deg, hsl(var(--warning) / 0.1), hsl(var(--warning) / 0.05));
+  border: 1px solid hsl(var(--warning) / 0.2);
+}
+
+.health-status-critical {
+  color: var(--destructive);
+  background: linear-gradient(135deg, hsl(var(--destructive) / 0.1), hsl(var(--destructive) / 0.05));
+  border: 1px solid hsl(var(--destructive) / 0.2);
+}
+
+/* Mobile responsive design improvements */
+@media (max-width: 768px) {
+  .floating-emergency {
+    bottom: 100px;
+    right: 16px;
+  }
+  
+  .card-hover:hover {
+    transform: none;
+  }
+  
+  .button-smooth:hover {
+    transform: none;
+  }
+}
+
+/* Medical-friendly accessibility improvements */
+.medical-font-large {
+  font-size: 1.125rem;
+  line-height: 1.75;
+}
+
+.medical-contrast-high {
+  filter: contrast(1.2);
+}
+
+/* Focus improvements for accessibility */
+.focus-visible\:ring-primary:focus-visible {
+  --tw-ring-color: hsl(var(--primary));
+}
